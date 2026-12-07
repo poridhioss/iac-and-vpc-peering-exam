@@ -10,7 +10,8 @@ You will then use that remote backend to build two isolated VPCs, connect them w
 
 ## Architecture
 
-![Architecture](architecture.png)
+<img width="1360" height="1000" alt="image" src="https://github.com/user-attachments/assets/305ce47a-3472-4cde-ae13-c5c501258ee8" />
+
 
 *Backend bootstrap and main network stack in the same AWS account and region.*
 
